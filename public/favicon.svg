@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D94CB8"/>
+      <stop offset="100%" stop-color="#B8A9D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#111111"/>
+  <path
+    d="M18 44V20h6.5l4.5 14.5L33.5 20H40v24h-4.8V28.8L30 44h-3.8l-5.2-15.2V44H18Z"
+    fill="url(#hf-grad)"/>
+</svg>
+
