@@ -1,0 +1,113 @@
+backend:
+  name: github
+  repo: Pavilion-devs/damzthedj
+  branch: main
+  base_url: https://damzthedj.vercel.app
+  auth_endpoint: /api/auth
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "content"
+    label: "Site Content"
+    files:
+      - name: "projects"
+        label: "Mixes & Events"
+        file: "src/data/projects.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Projects"
+            widget: "list"
+            fields:
+              - { name: "id", label: "ID", widget: "number" }
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "subtitle", label: "Subtitle", widget: "string" }
+              - { name: "image", label: "Thumbnail URL", widget: "string" }
+              - { name: "num", label: "Display Number", widget: "string" }
+              - { name: "type", label: "Type", widget: "select", options: ["mix", "event"] }
+              - { name: "youtubeId", label: "YouTube Video ID", widget: "string" }
+
+      - name: "services"
+        label: "Services"
+        file: "src/data/services.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Services"
+            widget: "list"
+            fields:
+              - { name: "id", label: "ID", widget: "number" }
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              - name: "images"
+                label: "Images"
+                widget: "list"
+                field: { name: "image", label: "Image", widget: "image" }
+
+      - name: "clients"
+        label: "Clients & Partners"
+        file: "src/data/clients.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Clients"
+            widget: "list"
+            fields:
+              - { name: "id", label: "ID", widget: "number" }
+              - { name: "name", label: "Name", widget: "string" }
+              - name: "logos"
+                label: "Logos"
+                widget: "list"
+                field: { name: "logo", label: "Logo", widget: "image" }
+              - { name: "url", label: "Website URL", widget: "string", required: false }
+              - { name: "invert", label: "Invert Logo (for dark logos)", widget: "boolean", default: false }
+
+      - name: "testimonials"
+        label: "Testimonials"
+        file: "src/data/testimonials.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Testimonials"
+            widget: "list"
+            fields:
+              - { name: "id", label: "ID", widget: "number" }
+              - { name: "quote", label: "Quote", widget: "text" }
+              - { name: "author", label: "Author Name", widget: "string" }
+              - { name: "role", label: "Role / Event", widget: "string" }
+
+      - name: "about"
+        label: "Meet Damz (About)"
+        file: "src/data/about.json"
+        format: "json"
+        fields:
+          - { name: "label", label: "Section label", widget: "string", hint: "e.g. Meet Damz" }
+          - { name: "headline", label: "Headline", widget: "text", hint: "Main tagline (use line break for second line)" }
+          - { name: "headlineHighlight", label: "Word to emphasize in headline", widget: "string", hint: "e.g. experiences" }
+          - name: "paragraphs"
+            label: "About paragraphs"
+            widget: "list"
+            fields:
+              - { name: "text", label: "Paragraph", widget: "text" }
+          - name: "genreTerms"
+            label: "Genre terms (styled in last paragraph)"
+            widget: "list"
+            field: { name: "term", label: "Genre", widget: "string" }
+          - { name: "image", label: "About image", widget: "image", hint: "Upload or choose; path is saved." }
+          - { name: "imageAlt", label: "About image alt text", widget: "string" }
+
+      - name: "gallery"
+        label: "Gallery"
+        file: "src/data/gallery.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Gallery Images"
+            widget: "list"
+            summary: "{{fields.alt}}"
+            fields:
+              - { name: "id", label: "ID", widget: "number" }
+              - { name: "src", label: "Image", widget: "image", hint: "Add/remove images with +/-. To see the image, open the live site or use «Replace with URL» with the full image URL." }
+              - { name: "alt", label: "Alt Text", widget: "string" }

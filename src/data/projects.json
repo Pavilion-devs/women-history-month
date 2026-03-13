@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "BEST OF 2025 🔥",
+      "subtitle": "POP • DANCE • HOUSE | Year End 1 Hour",
+      "image": "https://img.youtube.com/vi/2PySKSe8mmc/maxresdefault.jpg",
+      "num": "01",
+      "type": "mix",
+      "youtubeId": "2PySKSe8mmc"
+    },
+    {
+      "id": 2,
+      "title": "Afrobeats Dancehall Beach Party",
+      "subtitle": "Toronto, Canada",
+      "image": "https://img.youtube.com/vi/4dDCG5MPgQg/maxresdefault.jpg",
+      "num": "02",
+      "type": "mix",
+      "youtubeId": "4dDCG5MPgQg"
+    },
+    {
+      "id": 3,
+      "title": "Afrohouse Amapiano Fusion",
+      "subtitle": "Home Mix",
+      "image": "https://img.youtube.com/vi/VexgEbMiorI/maxresdefault.jpg",
+      "num": "03",
+      "type": "mix",
+      "youtubeId": "VexgEbMiorI"
+    },
+    {
+      "id": 4,
+      "title": "Live Set at Acqua Supper Club",
+      "subtitle": "Toronto - Afrohouse, Dancehall",
+      "image": "https://img.youtube.com/vi/n_zvUMM-H7Y/maxresdefault.jpg",
+      "num": "04",
+      "type": "event",
+      "youtubeId": "n_zvUMM-H7Y"
+    },
+    {
+      "id": 5,
+      "title": "Detty December Pure Afrobeat",
+      "subtitle": "Live Set - Lagos, Nigeria",
+      "image": "https://img.youtube.com/vi/JU9wq_zFIAk/maxresdefault.jpg",
+      "num": "05",
+      "type": "event",
+      "youtubeId": "JU9wq_zFIAk"
+    },
+    {
+      "id": 6,
+      "title": "Old School Afrobeat, Dancehall & Amapiano",
+      "subtitle": "Damz and Friends Edition",
+      "image": "https://img.youtube.com/vi/3RWhkXypW7M/maxresdefault.jpg",
+      "num": "06",
+      "type": "mix",
+      "youtubeId": "3RWhkXypW7M"
+    }
+  ]
+}

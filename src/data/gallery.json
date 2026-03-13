@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "src": "/gallery/gallery-1.jpg",
+      "alt": "DJ Damz Performance"
+    },
+    {
+      "id": 2,
+      "src": "/gallery/gallery-2.jpg",
+      "alt": "DJ Damz Event"
+    },
+    {
+      "id": 3,
+      "src": "/gallery/gallery-3.jpg",
+      "alt": "DJ Damz Live Set"
+    },
+    {
+      "id": 4,
+      "src": "/gallery/gallery-4.jpg",
+      "alt": "DJ Damz Club Night"
+    },
+    {
+      "id": 5,
+      "src": "/gallery/gallery-5.jpg",
+      "alt": "DJ Damz Festival"
+    },
+    {
+      "id": 6,
+      "src": "/gallery/gallery-6.jpg",
+      "alt": "DJ Damz Corporate Event"
+    },
+    {
+      "id": 7,
+      "src": "/gallery/gallery-7.jpg",
+      "alt": "DJ Damz Performance"
+    },
+    {
+      "id": 8,
+      "src": "/gallery/gallery-8.jpg",
+      "alt": "DJ Damz Event"
+    },
+    {
+      "id": 9,
+      "src": "/gallery/gallery-9.jpg",
+      "alt": "DJ Damz Live"
+    },
+    {
+      "id": 10,
+      "src": "/gallery/gallery-10.jpg",
+      "alt": "DJ Damz Show"
+    },
+    {
+      "id": 11,
+      "src": "/gallery/gallery-11.jpg",
+      "alt": "DJ Damz Event Night"
+    },
+    {
+      "id": 12,
+      "src": "/gallery/gallery-12.jpg",
+      "alt": "DJ Damz Performance"
+    }
+  ]
+}

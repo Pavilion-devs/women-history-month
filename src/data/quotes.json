@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "quote": "Music is the great uniter. An incredible force. Something that people who differ on everything and anything else can have in common.",
+      "author": "Sarah Dessen",
+      "role": "Author & Storyteller"
+    },
+    {
+      "id": 2,
+      "quote": "I'm not bossy. I'm the boss.",
+      "author": "Beyoncé",
+      "role": "Artist & Visionary"
+    },
+    {
+      "id": 3,
+      "quote": "I learned a long time ago that there is something worse than missing the goal, and that's not pulling the trigger.",
+      "author": "Mia Hamm",
+      "role": "Athlete & Leader"
+    },
+    {
+      "id": 4,
+      "quote": "The most courageous act is still to think for yourself. Aloud.",
+      "author": "Coco Chanel",
+      "role": "Pioneer & Creator"
+    },
+    {
+      "id": 5,
+      "quote": "We realize the importance of our voices only when we are silenced.",
+      "author": "Malala Yousafzai",
+      "role": "Activist & Nobel Laureate"
+    },
+    {
+      "id": 6,
+      "quote": "I just want women to always feel in control. Because we're capable, we're so capable.",
+      "author": "Nicki Minaj",
+      "role": "Artist & Mogul"
+    }
+  ]
+}

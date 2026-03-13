@@ -1,0 +1,18 @@
+Devs, this is not a drill 🚨 
+
+We’re dropping a Women’s History Month playlist to spotlight amazing women artists on Audius and we need your help to make it bigger than ever..
+
+Build UI, an app, or anything creative around it for your chance at 3,000 $AUDIO!
+
+API LINK: https://api.audius.co/v1/playlists/dp2Vo4m
+
+
+The official Women's History Month playlist launches this Monday, March 9th on Audius!
+
+Submit a link to your demo or project by EOD Friday, March 13th to http://discord.gg/audius (#developers) 🔗
+Audius
+@audius
+·
+Mar 6
+Start listening: http://audius.co
+Start building: http://openaudio.org

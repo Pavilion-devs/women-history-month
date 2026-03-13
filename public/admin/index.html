@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Content Manager | DamztheDJ</title>
+</head>
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    (function() {
+      var baseUrl = window.location.origin;
+      function resolveImageSrc() {
+        document.querySelectorAll('img[src^="/"]').forEach(function(img) {
+          var s = img.getAttribute('src');
+          if (s && s.indexOf('http') !== 0) {
+            img.src = baseUrl + s;
+          }
+        });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function() {
+          setTimeout(resolveImageSrc, 500);
+          var observer = new MutationObserver(function() { setTimeout(resolveImageSrc, 100); });
+          observer.observe(document.body, { childList: true, subtree: true });
+        });
+      } else {
+        setTimeout(resolveImageSrc, 500);
+        var observer = new MutationObserver(function() { setTimeout(resolveImageSrc, 100); });
+        if (document.body) observer.observe(document.body, { childList: true, subtree: true });
+      }
+    })();
+  </script>
+</body>
+</html>

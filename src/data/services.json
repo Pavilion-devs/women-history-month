@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Corporate Events",
+      "description": "Professional entertainment that elevates your brand. Product launches, company parties, networking events — I deliver sophisticated sets that match your corporate vision while keeping the energy exactly where you need it.",
+      "images": [
+        "/services/corporate-1.jpg",
+        "/services/corporate-2.jpg",
+        "/services/corporate-3.jpg",
+        "/services/corporate-4.jpg",
+        "/services/corporate-5.jpg",
+        "/services/unimelb.jpg",
+        "/services/AudioTechnica.JPEG"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Radio and Podcasts",
+      "description": "Experienced radio host and podcast co-host. Former DJ at 3RRR Radio Melbourne and co-host of Yarns x Vibes podcast. Available for guest appearances, mix features, and collaborative content that amplifies diverse voices and sounds.",
+      "images": [
+        "/services/radio-1.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Private Events",
+      "description": "From intimate gatherings to grand celebrations, I bring the perfect soundtrack to your special moments. Birthday parties, anniversaries, house parties — every event gets a custom-curated experience that keeps your guests dancing all night long.",
+      "images": []
+    },
+    {
+      "id": 4,
+      "title": "Clubs & Festivals",
+      "description": "High-energy performances that command the dance floor. With a signature blend of Afrobeats, Amapiano, R&B, and Dancehall, I create unforgettable nights that leave crowds wanting more. Ready to take your venue to the next level.",
+      "images": [
+        "/services/clubs-1.jpg",
+        "/services/clubs-2.jpg",
+        "/services/clubs-3.jpg",
+        "/services/clubs-4.jpg",
+        "/services/clubs-5.jpg",
+        "/services/clubs-6.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Weddings",
+      "description": "Your love story deserves the perfect musical backdrop. From the ceremony to the last dance, I craft seamless transitions and read the room to ensure every moment is magical. Specializing in multicultural celebrations that honor diverse traditions.",
+      "images": [
+        "/services/wedding-1.jpg"
+      ]
+    }
+  ]
+}

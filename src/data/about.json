@@ -1,0 +1,21 @@
+{
+  "label": "Meet Damz",
+  "headline": "I don't just play music.\nI craft experiences.",
+  "headlineHighlight": "experiences",
+  "paragraphs": [
+    { "text": "Damz, fondly called Big DAMZ, is a Nigerian-born DJ who started her career in Melbourne, Australia. Since 2021, she's been making waves locally and internationally under the brand \"Damzthedj\" — known for her infectious energy and impeccable music curation." },
+    { "text": "Beyond the decks, Damz has co-hosted the Yarns x Vibes podcast and hosted at 3RRR Radio in Melbourne. For her, DJing isn't just about playing music — it's about crafting immersive experiences that take audiences through eras and genres that evoke emotion and nostalgia." },
+    { "text": "Her Nigerian heritage remains a cornerstone of her craft, influencing sets that seamlessly blend 2000s R&B, Afrobeats, Amapiano, Afrohouse, Highlife, Fuji, Dancehall, and a rich array of African rhythms. Recognized by Audio-Technica worldwide and SheDJs Global in Canada, Damz is a dynamic force pushing boundaries and sharing her love for music globally." }
+  ],
+  "genreTerms": [
+    { "term": "2000s R&B" },
+    { "term": "Afrobeats" },
+    { "term": "Amapiano" },
+    { "term": "Afrohouse" },
+    { "term": "Highlife" },
+    { "term": "Fuji" },
+    { "term": "Dancehall" }
+  ],
+  "image": "/1.jpg",
+  "imageAlt": "Damz the DJ"
+}
