@@ -152,14 +152,13 @@ function App() {
       gsap.to(tween, { timeScale: isScrollingDown ? 1 : -1, duration: 0.5 })
       currentScroll = window.pageYOffset
 
-      const heroSection = document.querySelector('.hero')
       const workSection = document.querySelector('.work')
       const footerSection = document.querySelector('footer')
       const playlistSection = document.querySelector('.playlist-section')
       const navHeight = 80
       let isDark = false
 
-      ;[heroSection, workSection, footerSection, playlistSection].forEach(section => {
+      ;[workSection, footerSection, playlistSection].forEach(section => {
         if (section) {
           const rect = section.getBoundingClientRect()
           if (rect.top <= navHeight && rect.bottom >= 0) isDark = true
